@@ -1,27 +1,68 @@
-# Hi there, I'm Mahmoud Mohammed Mahmoud Radi 👋
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=mahmoud-elagmy"><img src="https://www.gitskins.com/api/section/hero?username=mahmoud-elagmy&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189234421%3Fv%3D4" alt="mahmoud-elagmy hero visual" /></a>
+</p>
 
-I am a Computer Science student at October 6 University. I am passionate about solving complex algorithmic challenges and building modern, interactive frontend layouts.
+<p align="center"><b>Mahmoud Mohammed Mahmoud Radi</b> · Frontend or full-stack engineer<br/><sub>CS student at October 6 University in Egypt. Passionate about competitive programming (Codeforces, VJudge) and building modern, responsive web interfaces. Const</sub></p>
 
-* 🔭 Currently working on: Frontend web development (focusing on complex CSS keyframe animations) and Java GUI applications.
-* 🌱 Currently learning: Advanced competitive programming techniques and microprocessor and computer architecture.
-* 👯 Looking to collaborate on: Open-source web projects and competitive programming team contests.
+<p align="center"><a href="https://github.com/mahmoud-elagmy">GitHub</a></p>
 
-### 💻 Tech Stack & Tools
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
-**Languages:**  
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) 
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=mahmoud-elagmy&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189234421%3Fv%3D4" alt="mahmoud-elagmy projects visual" />
+</p>
 
-**Frontend Web Development:**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) 
+- [Leon_Template](https://github.com/Mahmoud-Elagmy/Leon_Template) · ★ 0
+- [Mahmoud-Elagmy](https://github.com/Mahmoud-Elagmy/Mahmoud-Elagmy) · ★ 0
+- [starting_e-commerce](https://github.com/Mahmoud-Elagmy/starting_e-commerce) · ★ 0
+- [Checmisty_Reference_Project](https://github.com/Mahmoud-Elagmy/Checmisty_Reference_Project) · ★ 0
+- [Tech_Hub](https://github.com/Mahmoud-Elagmy/Tech_Hub) · ★ 0
+- [Stock_Exchnage](https://github.com/Mahmoud-Elagmy/Stock_Exchnage) · ★ 0
 
-**IDEs & Environments:**  
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![VS Code Insiders](https://img.shields.io/badge/VS_Code_Insiders-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) 
-![Visual Studio Community](https://img.shields.io/badge/Visual_Studio_Community-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)
+</details>
 
-**Competitive Programming:**
-![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)
-![AtCoder](https://img.shields.io/badge/AtCoder-222222?style=for-the-badge&logo=atcoder&logoColor=white)
-![Codewars](https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white)
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=mahmoud-elagmy&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189234421%3Fv%3D4" alt="mahmoud-elagmy stack visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
+
+<b>17</b> public repositories, <b>0</b> stars, <b>118</b> contributions in the last year, a longest streak of <b>5</b> days and <b>1</b> followers.
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=mahmoud-elagmy&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189234421%3Fv%3D4" alt="mahmoud-elagmy stats visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=mahmoud-elagmy&theme=neon" alt="mahmoud-elagmy contribution activity" />
+</p>
+
+</details>
+
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=mahmoud-elagmy&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189234421%3Fv%3D4" alt="mahmoud-elagmy social visual" />
+</p>
+
+</details>
+
+<p align="center"><sub>Mahmoud Mohammed Mahmoud Radi · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=mahmoud-elagmy">GitSkins</a></sub></p>
